@@ -2,9 +2,11 @@
 
 Can your CD player play every track while the same disc shows color artwork? Help us test this on different burners, discs and players.
 
-**[Download test builds](https://github.com/NCC-1701-A/DiscImageStudio-Testing/releases) · [Share your results](https://github.com/NCC-1701-A/DiscImageStudio-Testing/issues/new) · [Calibration guide](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/blob/main/docs/CALIBRATION_TUTORIAL.en.md)**
+**Downloads are currently unavailable.** This repository is open for test instructions and feedback. No test builds have been published here yet.
 
-## Choose one Windows x64 build
+**[Share your results](https://github.com/NCC-1701-A/DiscImageStudio-Testing/issues/new) · [Calibration guide](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/blob/main/docs/CALIBRATION_TUTORIAL.en.md)**
+
+## Planned Windows x64 builds
 
 | Interface | Version |
 | --- | --- |
@@ -12,7 +14,7 @@ Can your CD player play every track while the same disc shows color artwork? Hel
 | WPF | 11.2.5 |
 | Classic | 1.0.3 |
 
-Open **Releases → Assets**. Choose the installer (`Setup.exe`) or extract the entire portable archive (`Release.zip`) before launching it. Each interface has its own version numbering.
+Each interface has its own version numbering.
 
 ## Try a burn
 
